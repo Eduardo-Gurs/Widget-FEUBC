@@ -1,0 +1,13 @@
+[fast01]
+PanelWidth=960
+PanelHeight=540
+CornerRadius=24
+ReleaseGpuAfterSec=8
+MaxMemoryMB=77
+HideOnFullscreen=1
+
+; URL publica donde hospedas tu appcast.xml
+UpdateAppcastUrl=
+; Clave publica EdDSA opcional (solo si distribuyes WinSparkle.dll junto al .exe)
+UpdateEdDSAPubKey=
+AutoCheckUpdates=1

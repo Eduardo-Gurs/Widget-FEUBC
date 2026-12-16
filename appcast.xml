@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" xmlns:dc="http://purl.org/dc/elements/1.1/">
+  <channel>
+    <title>fast01 — Actualizaciones</title>
+    <description>Canal oficial de actualizaciones automaticas para fast01 (Windows x64)</description>
+    <language>es</language>
+    <item>
+      <title>fast01 0.17.0</title>
+      <description><[CDATA[
+        <h3>Novedades en fast01 0.17.0</h3>
+        <ul><li>Instalador y autoactualizacion</li></ul>
+      ]]></description>
+      <enclosure
+        url="[suspicious link removed]/fast01-setup-0.17.0.exe"
+        sparkle:version="0.17.0"
+        sparkle:shortVersionString="0.17.0"
+        sparkle:os="windows-x64"
+        length="2265319"
+        type="application/octet-stream" />
+    </item>
+  </channel>
+</rss>
