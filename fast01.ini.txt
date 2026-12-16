@@ -7,7 +7,7 @@ MaxMemoryMB=77
 HideOnFullscreen=1
 
 ; URL publica donde hospedas tu appcast.xml
-UpdateAppcastUrl=
+UpdateAppcastUrl=https://github.com/Eduardo-Gurs/Widget-FEUBC/releases/latest/download/appcast.xml
 ; Clave publica EdDSA opcional (solo si distribuyes WinSparkle.dll junto al .exe)
 UpdateEdDSAPubKey=
 AutoCheckUpdates=1
